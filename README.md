@@ -28,7 +28,7 @@ MeN=CH–CH2PH2 is mapped onto the P–N–C=N chelate of the 1a template.
 
 ```bash
 # one ligand: writes <name>_TS1/_TS2/_7R .xyz and Gaussian .gjf files
-python -m branchgen "CC(C)c1cccc(C(C)C)c1N=C(NP(C(C)C)C(C)C)c1ccc(C(C)(C)C)cc1" --name K011 -o out
+python -m branchgen "CC(C)c1cccc(C(C)C)c1N=C(NP(C(C)C)C(C)C)c1ccc(C(C)(C)C)cc1" --name A11 -o out
 
 # batch mode: CSV with columns name,smiles
 python -m branchgen -i examples/ligands.csv -o out
@@ -73,7 +73,7 @@ example passed
 ```
 
 `examples/ligands.csv` contains this ligand, ligand 1a itself (returned unchanged from the templates) and the
-library-A ligand K011 (Ar = 2,6-iPr2C6H3).
+library-A ligand A11 (Ar = 2,6-iPr2C6H3; ligand IDs as in the paper).
 
 ## Templates
 
